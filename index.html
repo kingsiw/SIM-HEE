@@ -905,7 +905,7 @@ if (typeof module !== 'undefined') module.exports = { esc, barsHTML, gaugeSVG, r
 /* ===== 화면 동작: 플레이어 · 설문 마법사 · 결과 표시 ===== */
 const $ = id => document.getElementById(id);
 const DUR = 186;
-const FILES = { low: 'audio/deepsea_low.mp3', mid: 'audio/deepsea_mid.mp3', high: 'audio/deepsea_high.mp3' }, LVNAME = { low: '약', mid: '보통', high: '강' };
+const FILES = { low: 'deepsea_low.mp3', mid: 'deepsea_mid.mp3', high: 'deepsea_high.mp3' }, LVNAME = { low: '약', mid: '보통', high: '강' };
 const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
 const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const goTo = (el, block) => { try { el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: block || 'start' }); } catch (e) { el.scrollIntoView(); } };
